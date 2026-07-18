@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+
+# Secrets — NEVER commit these
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials*
+accounts*.txt
+
+# Scratch / private notes not meant for a public portfolio
+private/
+scratch/
+notes-private/
